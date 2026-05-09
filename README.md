@@ -2,6 +2,12 @@
 
 Quick.ai is a full-stack AI-powered content creation platform that provides multiple AI tools for generating articles, blog titles, images, videos, and more.
 
+
+🌐 Live Demo
+🛒 User Website
+https://quickai-pi-one.vercel.app/
+
+
 ## 🚀 Features
 
 - **AI Article Writer** - Generate high-quality articles on any topic
